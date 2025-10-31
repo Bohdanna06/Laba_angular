@@ -1,0 +1,76 @@
+
+/* Центруємо все гарно */
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.profile-title {
+  color: #ffca28;
+  font-size: 52px;
+  margin-bottom: 20px;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.profile-card {
+  color: antiquewhite;
+  border-radius: 16px;
+  padding: 30px 40px;
+  max-width: 700px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.05); /* легка напівпрозорість */
+}
+
+/* решта стилів залишаємо як було */
+.intro {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.info-block {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.info-block h3,
+.about h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color:#ffca28;
+}
+
+.info-block ul {
+  list-style: none;
+  font-size: 18px;
+  padding-left: 0;
+}
+
+.info-block li {
+  margin-bottom: 8px;
+}
+
+.about p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #ffca28;
+  color: #333;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 18px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffd95b;
+  transform: scale(1.05);
+}
